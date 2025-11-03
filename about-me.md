@@ -12,12 +12,14 @@ In my opinion, great documentation helps customers both onboard and resolve issu
 
 ## The types of writing that I have done and where
 
+I love to write and I also love to help people understand concepts. Most of the content that I have written over the years, blends these together.
+
 | Company | Content | Time |
 | :--- | :--- | :--- |
-| Alistair Gray (My own company) | Non-fictional writing (Self Help) - Finding Your Fire | 6 Months |
-| Leanspace | Technical Documentation<br/>Technical Blogs<br/>Product Descriptions<br/>Proposals | 3 Year |
+| Alistair Gray (My own company) | Non-fictional Writing (Self Help) - Finding Your Fire<br/>Fictional Writing (Sci Fi) - Unseen (Working Title) | 1 Year |
+| Leanspace | Technical Documentation<br/>Technical Blogs<br/>Product Descriptions<br/>Proposals | 3 Years |
 | Paprika XYZ | Fictional Writing | 4 Months |
-| IBM / Reece | Technical Documentation | 9 Months |
+| IBM / Reece | Technical Documentation<br/>Instructional Content | 9 Months |
 | Agile Eleven | Instructional Content | 1.5 Years |
-| ANZ Bank | Instructional Content | 1 Year |
+| ANZ Bank | Instructional Content<br/>UX Writing | 1 Year |
 | Myer | E-Commerce Product Descriptions<br/>Product Descriptions<br/>Instructional Content | 2.5 Years |
